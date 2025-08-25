@@ -1,16 +1,24 @@
-## Hi there 👋
+## 👤 About Me
+I'm a software developer and IT consultant, born in 1998. I started coding at the age of 16 and have since gained over 10 years of experience in programming, web development, and Windows application development.  
 
-<!--
-**MohammadAmirjani/MohammadAmirjani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- *Roles I've worked in:* IT Consultant & Specialist, Senior Developer, QA Assistant, Web Developer  
+- *Languages & Technologies:* C#, C++, JavaScript, React, HTML/CSS  
+- *Expertise:* Website design, desktop software development, IT solutions, QA & testing  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Projects & Skills
+Here you'll find examples of my work, including:  
+
+- *Web Development:* Full-stack web applications using React and JavaScript  
+- *Windows Development:* Desktop applications using C# and C++  
+- *IT Consulting:* Providing IT solutions and technical support for various projects  
+- *Quality Assurance:* Testing and improving software reliability  
+
+---
+
+## 🚀 Contact
+Feel free to reach out or connect with me via:  
+- [LinkedIn](https://am.linkedin.com/in/mohammad-amirjani-35774b379)  
+- [Email](mailto:imohammadamirjani@example.com)  
+- [GitHub](https://github.com/MohammadAmirjani)  
